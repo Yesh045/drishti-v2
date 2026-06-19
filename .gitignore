@@ -1,0 +1,14 @@
+# Ignore Python caches
+__pycache__/
+*.pyc
+
+# Ignore large datasets, extracted features, and model weights
+*.npy
+*.pth
+*.pt
+extracted_features/
+
+# Ignore test videos and outputs
+*.mp4
+*.gif
+outputs/
